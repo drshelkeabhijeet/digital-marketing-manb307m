@@ -1,0 +1,390 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "92ffd390-4555-4ea5-9ff5-8f9f9e062992",
+  "lecture_uuid": "27f8b559-ccdf-4c0a-bda1-b98d0cab266e",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 10,
+    "total_duration_seconds": 2130,
+    "interactive_slide_indices": [
+      7,
+      9
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "ce0ccf7b-2bb1-4e0d-87cb-29a0ec447816",
+      "slide_number": 1,
+      "title": "Strategy, Role in Business, Metrics, and KPIs",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Strategy, Role in Business, Metrics, and KPIs"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "A digital marketing strategy is a structured plan connecting business goals to measurable digital actions. The SOSTAC fr"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Strategy, Role in Business, Metrics, and KPIs"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing A digital marketing strategy is a structured plan connecting business goals to measurable digital actions. The SOSTAC fr"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Welcome to Strategy, Role in Business, Metrics, and KPIs. Today we explore how digital marketing transforms business strategy in the Indian context."
+      ]
+    },
+    {
+      "slide_uuid": "b30b7177-d586-49ca-a830-915efc34cf58",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO3.1: Construct a digital marketing strategy using the SOSTAC framework (Situation, Ob",
+            "LO3.2: Identify and interpret key digital marketing KPIs \u2014 CTR, CPC, CPA, ROAS, CAC, CL",
+            "LO3.3: Evaluate the strategic role of digital marketing in business growth, using case "
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Construct a digital marketing strategy using the SOSTAC framework (Situation, Ob",
+              "Identify and interpret key digital marketing KPIs \u2014 CTR, CPC, CPA, ROAS, CAC, CL",
+              "Evaluate the strategic role of digital marketing in business growth, using case "
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "08c4b665-b8e0-49e8-a2bd-f20cea58d353",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "A digital marketing strategy is a structured plan connecting business goals to measurable digital actions. The SOSTAC framework (PR Smith): Situation (where are we now?), Objectives (where do we want to be?), Strategy (how do we get there?), Tactics (specific tools), Action (who does what), Control (measurement)."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "A digital marketing strategy is a structured plan connecting business goals to measurable digital actions. The SOSTAC framework (PR Smith): Situation (where are we now?), Objectives (where do we want to be?), Strategy (how do we get there?), Tactics (specific tools), Action (who does what), Control (measurement)."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "975d8358-7e3f-4e42-ab16-a5f93103d749",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Essential KPIs for the Indian market: CTR: Search ads 3-5%, display 0.3-0.5%. CPC: Google India Rs. 15-40. CPA: E-commerce Rs. 200-800; B2B SaaS Rs. 2000-8000. ROAS: Healthy e-commerce 4x-8x. CAC: D2C brands target CAC < 1/3 of CLV. CLV: Nykaa beauty customer ~Rs. 5000-8000. Conversion Rate: Indian e-commerce 1.5-3%; well-optimised 3-6%."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Essential KPIs for the Indian market: CTR: Search ads 3-5%, display 0.3-0.5%. CPC: Google India Rs. 15-40. CPA: E-commerce Rs. 200-800; B2B SaaS Rs. 2000-8000. ROAS: Healthy e-commerce 4x-8x. CAC: D2C brands target CAC < 1/3 of CLV. CLV: Nykaa beauty customer ~Rs. 5000-8000. Conversion Rate: Indian e-commerce 1.5-3%; well-optimised 3-6%."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "45990410-9e22-40e7-a44c-5ebd5ddd04f0",
+      "slide_number": 5,
+      "title": "Key Drivers & Enablers",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "The strategic role extends beyond sales. Zomato uses digital for brand building, customer retention (Zomato Gold), market intelligence (order data for cloud kitchen locations), and investor communication (digital annual reports)."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "The strategic role extends beyond sales. Zomato uses digital for brand building, customer retention (Zomato Gold), market intelligence (order data for cloud kitchen locations), and investor communication (digital annual reports)."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore key drivers & enablers."
+      ]
+    },
+    {
+      "slide_uuid": "75d3184f-e385-4863-9c18-75429ad61126",
+      "slide_number": 6,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "2d9c0f2f-6eac-48e3-a82c-9baa359af065",
+      "slide_number": 7,
+      "title": "Interactive: KPI Dashboard Exercise",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "Given a fictional Indian D2C brand's campaign data, students compute ROAS, CAC, and conversion rates, then diagnose which channels to scale or cut."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "Given a fictional Indian D2C brand's campaign data, students compute ROAS, CAC, and conversion rates, then diagnose which channels to scale or cut."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1200
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. Given a fictional Indian D2C brand's campaign data, students compute ROAS, CAC, and conversion rates, then diagnose which channels to scale or cut. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "a559093f-2b3d-4c63-b985-85675930f7f2",
+      "slide_number": 8,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Chaffey, D. (2019). Digital Marketing. Pearson. Chapter 4: Digital Marketing Strategy."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Chaffey, D. (2019). Digital Marketing. Pearson. Chapter 4: Digital Marketing Strategy."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "c02b67c5-9b6a-429d-bfc8-d1550c4f9260",
+      "slide_number": 9,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO3.1: Construct a digital marketing strategy using the SOSTAC framework (Situation, Objectives, Strategy, ",
+            "LO3.2: Identify and interpret key digital marketing KPIs \u2014 CTR, CPC, CPA, ROAS, CAC, CLV, Engagement Rate, ",
+            "LO3.3: Evaluate the strategic role of digital marketing in business growth, using case data from Indian uni"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Construct a digital marketing strategy using the SOSTAC framework (Situation, Objectives, Strategy, ",
+              "Identify and interpret key digital marketing KPIs \u2014 CTR, CPC, CPA, ROAS, CAC, CLV, Engagement Rate, ",
+              "Evaluate the strategic role of digital marketing in business growth, using case data from Indian uni"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "ce9a3c6d-ef3e-4dd7-916a-8b5291dfd20f",
+      "slide_number": 10,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: Creating an Effective Website for Digital Marketing. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview Creating an Effective Website for Digital Marketing Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

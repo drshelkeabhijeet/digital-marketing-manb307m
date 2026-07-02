@@ -1,0 +1,394 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "e83bde93-323e-4b0f-a5b9-f47050e2810c",
+  "lecture_uuid": "dc118934-2c15-464e-a4df-31d3e431d764",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 10,
+    "total_duration_seconds": 2430,
+    "interactive_slide_indices": [
+      7,
+      9
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "a65b05e1-6844-4f0b-906a-d757c781610f",
+      "slide_number": 1,
+      "title": "Future Trends: AI, Machine Learning, Voice Search, and Video Marketing",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Future Trends: AI, Machine Learning, Voice Search, and Video Marketing"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "AI is a present reality, not future. GENERATIVE AI: Indian D2C brands use ChatGPT/Jasper for product descriptions at sca"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Future Trends: AI, Machine Learning, Voice Search, and Video Marketing"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing AI is a present reality, not future. GENERATIVE AI: Indian D2C brands use ChatGPT/Jasper for product descriptions at sca"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Welcome to Future Trends: AI, Machine Learning, Voice Search, and Video Marketing. Today we explore how digital marketing transforms business strategy in the Indian context."
+      ]
+    },
+    {
+      "slide_uuid": "8fb2683d-a072-40ae-916f-647f2fea9fc1",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO16.1: Evaluate AI/ML impact on marketing: generative AI for content, predictive analyt",
+            "LO16.2: Assess voice search growth in India (45%+ by 2027, vernacular-driven) and implic",
+            "LO16.3: Analyse the video marketing revolution: short-form dominance, live commerce ($5B",
+            "LO16.4: Forecast India's digital marketing landscape 2025-2030: regulation, consolidatio"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Evaluate AI/ML impact on marketing: generative AI for content, predictive analyt",
+              "Assess voice search growth in India (45%+ by 2027, vernacular-driven) and implic",
+              "Analyse the video marketing revolution: short-form dominance, live commerce ($5B",
+              "Forecast India's digital marketing landscape 2025-2030: regulation, consolidatio"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 4 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "28589816-e47c-49f0-8ff3-f558b6a4ec33",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "AI is a present reality, not future. GENERATIVE AI: Indian D2C brands use ChatGPT/Jasper for product descriptions at scale. PREDICTIVE ANALYTICS: Zomato analyses 100M+ orders/month for personalised recommendations. PROGRAMMATIC: 40%+ of Indian digital ad spend. AI PERSONALISATION: Amazon India drives 35% revenue from recommendations."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "AI is a present reality, not future. GENERATIVE AI: Indian D2C brands use ChatGPT/Jasper for product descriptions at scale. PREDICTIVE ANALYTICS: Zomato analyses 100M+ orders/month for personalised recommendations. PROGRAMMATIC: 40%+ of Indian digital ad spend. AI PERSONALISATION: Amazon India drives 35% revenue from recommendations."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "a01598a5-0534-4c29-8c1b-57f19d148eba",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "VOICE SEARCH: India is ground zero \u2014 22 languages, 45%+ voice queries by 2027. Vernacular voice: farmers asking about crop prices in Marathi. VIDEO: Live commerce projected $5B by 2025. Shoppable video collapses 'see ad to buy' into one tap. THE BHARAT USER: 70% of next 300M internet users from rural India, non-English. ETHICS: DPDP Act is just the start."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "VOICE SEARCH: India is ground zero \u2014 22 languages, 45%+ voice queries by 2027. Vernacular voice: farmers asking about crop prices in Marathi. VIDEO: Live commerce projected $5B by 2025. Shoppable video collapses 'see ad to buy' into one tap. THE BHARAT USER: 70% of next 300M internet users from rural India, non-English. ETHICS: DPDP Act is just the start."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "9aa8d4d0-66c7-4ac3-a823-b7fa68a8b450",
+      "slide_number": 5,
+      "title": "Key Drivers & Enablers",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "In an AI-saturated world, authenticity is the most scarce resource \u2014 fewer, better messages; honest claims; genuine value."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "In an AI-saturated world, authenticity is the most scarce resource \u2014 fewer, better messages; honest claims; genuine value."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore key drivers & enablers."
+      ]
+    },
+    {
+      "slide_uuid": "7b6f2a1d-33d7-4e73-8926-ae9363c25544",
+      "slide_number": 6,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "e3235609-8fb2-464f-8b71-36033828e875",
+      "slide_number": 7,
+      "title": "Interactive: Future-Ready Strategy Pitch",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "Teams pick an Indian brand, pitch a 2027 digital strategy incorporating AI, voice, and video trends \u2014 specific tools, budget, metrics. 5-min presentations."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "Teams pick an Indian brand, pitch a 2027 digital strategy incorporating AI, voice, and video trends \u2014 specific tools, budget, metrics. 5-min presentations."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1500
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. Teams pick an Indian brand, pitch a 2027 digital strategy incorporating AI, voice, and video trends \u2014 specific tools, budget, metrics. 5-min presentations. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "58ac9081-90e1-47a9-9e88-79a793730279",
+      "slide_number": 8,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Kotler, P. et al. (2021). Marketing 5.0: Technology for Humanity. Wiley."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Kotler, P. et al. (2021). Marketing 5.0: Technology for Humanity. Wiley."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "1df4c472-a5d8-4553-a34f-c976c12d2324",
+      "slide_number": 9,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO16.1: Evaluate AI/ML impact on marketing: generative AI for content, predictive analytics, programmatic ad",
+            "LO16.2: Assess voice search growth in India (45%+ by 2027, vernacular-driven) and implications for SEO, cont",
+            "LO16.3: Analyse the video marketing revolution: short-form dominance, live commerce ($5B Indian market by 20",
+            "LO16.4: Forecast India's digital marketing landscape 2025-2030: regulation, consolidation, the Bharat user, "
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Evaluate AI/ML impact on marketing: generative AI for content, predictive analytics, programmatic ad",
+              "Assess voice search growth in India (45%+ by 2027, vernacular-driven) and implications for SEO, cont",
+              "Analyse the video marketing revolution: short-form dominance, live commerce ($5B Indian market by 20",
+              "Forecast India's digital marketing landscape 2025-2030: regulation, consolidation, the Bharat user, "
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "9e5be586-ff79-49bb-8ffc-af3004846f93",
+      "slide_number": 10,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: TBA. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview TBA Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

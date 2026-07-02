@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "f5dceceb-4d28-437b-8c66-df32fec0d328",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_06",
+  "lecture_title": "SEO: On-page, Off-page, Technical SEO, and Content Curation",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.2"
+  ],
+  "content": "SEO increases organic search traffic. THREE PILLARS: 1. ON-PAGE \u2014 Keyword research (include vernacular/Hinglish: 'best phone under 15000', 'Diwali offers'), title tags, meta descriptions, header hierarchy (H1\u2192H2\u2192H3), image alt-text, and schema markup for rich snippets. 2. OFF-PAGE \u2014 Backlinks from Times of India/YourStory > 100 low-quality links. Digital PR through data-driven stories (Razorpay's 'Era of Rising Retail'). Guest posting on Inc42, YourStory. Local SEO via Google My Business. 3. TECHNICAL \u2014 XML sitemap, robots.txt, HTTPS, canonical tags, mobile-first, Core Web Vitals. CONTENT CURATION: Finding, organising, and sharing existing content with added commentary. Social Samosa built its following through curation.",
+  "learning_objectives": [
+    {
+      "lo_uuid": "a72d73d4-b04b-4181-9fd4-529960959e65",
+      "lo_id": "LO6.1",
+      "statement": "Apply on-page SEO: keywords, meta tags, header structure, internal linking, image alt-text, and schema markup for an Indian content website.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "f6c8a979-e958-47da-8982-1f7a7520c84f",
+      "lo_id": "LO6.2",
+      "statement": "Explain off-page SEO: backlink building, digital PR, guest posting, and local SEO \u2014 with emphasis on earning links from Indian domains (.in).",
+      "blooms_level": "understand"
+    },
+    {
+      "lo_uuid": "7e325b91-add6-4398-bb24-1078862ded3e",
+      "lo_id": "LO6.3",
+      "statement": "Diagnose technical SEO issues: crawlability, indexability, XML sitemaps, robots.txt, canonical tags, and structured data.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "19a61cf5-c0d5-4b21-b969-171bd1746df1",
+      "lo_id": "LO6.4",
+      "statement": "Differentiate content creation from content curation, and build a curation strategy that positions the brand as an industry thought leader.",
+      "blooms_level": "analyze"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for SEO: On-page, Off-page, Technical SEO, and Content Curation"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "eca76972-54b1-4e8a-8328-9bb7404e165e",
+      "component_type": "SEO Audit Practical",
+      "description": "Students audit a staging website: meta tags, heading hierarchy, broken links, page speed. Produce a prioritised fix list.",
+      "duration_minutes": 20
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "df3eeed5-7fac-4daa-bec3-f9bbf1ed777b",
+      "reference_citations": "Clarke, A. (2023). SEO 2023: Learn Search Engine Optimization.",
+      "reading_type": "Textbook"
+    }
+  ]
+}

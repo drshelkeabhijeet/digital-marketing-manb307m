@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "770a09e5-dfcb-4985-9479-c2b58acb6017",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_01",
+  "lecture_title": "Definition, Evolution and Traditional vs. Digital Marketing",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.1"
+  ],
+  "content": "Digital marketing is the application of internet-connected technologies to create, communicate, and deliver value to customers. Its evolution spans three eras: Web 1.0 (static brochure websites, 1990s), Web 2.0 (interactive, user-generated content, social media, 2000s), and Web 3.0 (semantic web, AI-driven personalisation, blockchain, present).\n\nIn India, the digital marketing landscape was fundamentally reshaped by the 'Jio moment' of 2016 \u2014 Reliance Jio's entry slashed data prices by over 90%, making India home to the world's cheapest mobile data. This, combined with the government's 'Digital India' campaign and UPI-based payment infrastructure, created the conditions for a massive digital consumer base. By 2025, India had over 900 million internet users, with rural India accounting for the majority of new adopters.\n\nTraditional marketing relies on one-way broadcast channels (TV commercials, newspaper ads, billboards, radio) where message reach is broad but targeting is crude and measurement is indirect. Digital marketing offers two-way engagement, granular audience segmentation, real-time performance tracking, and cost structures that scale from zero-budget organic to multi-crore paid campaigns.\n\nThe shift is not about replacement \u2014 it's about integration. Successful Indian brands like Titan and Tanishq blend traditional trust signals (TVCs during IPL, print in regional dailies) with digital engagement (Instagram reels, Google Shopping ads, WhatsApp commerce).",
+  "learning_objectives": [
+    {
+      "lo_uuid": "b8594090-037c-4f18-8b54-4dda814db6f1",
+      "lo_id": "LO1.1",
+      "statement": "Define digital marketing and trace its evolution from Web 1.0 to Web 3.0, including India's digital transformation post-2016 (Jio revolution, UPI, Digital India).",
+      "blooms_level": "understand"
+    },
+    {
+      "lo_uuid": "4e212e03-3190-42ef-bd90-4b579989a640",
+      "lo_id": "LO1.2",
+      "statement": "Compare traditional marketing (print, TV, outdoor) against digital marketing on reach, cost, measurability, targeting precision, and ROI \u2014 with Indian market data.",
+      "blooms_level": "understand"
+    },
+    {
+      "lo_uuid": "c3ca78eb-1745-4592-9aba-dcf053b206ac",
+      "lo_id": "LO1.3",
+      "statement": "Identify the key drivers that accelerated India's shift to digital: affordable smartphones, cheapest data globally, vernacular content explosion, and government digitisation initiatives.",
+      "blooms_level": "understand"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Definition, Evolution and Traditional vs. Digital Marketing"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "2d9937aa-b911-4eec-b51a-bb475e69ae73",
+      "component_type": "Comparative Analysis Exercise",
+      "description": "Students pick a real Indian brand (e.g., Amul, Parle-G) and map its marketing mix across traditional and digital channels. Present findings in pairs.",
+      "duration_minutes": 15
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "1bc725d7-2d8a-4325-8a47-3f3ff1d23d29",
+      "reference_citations": "Chaffey, D. & Ellis-Chadwick, F. (2019). Digital Marketing: Strategy, Implementation, and Practice. Pearson. Chapters 1-2.",
+      "reading_type": "Textbook"
+    }
+  ]
+}

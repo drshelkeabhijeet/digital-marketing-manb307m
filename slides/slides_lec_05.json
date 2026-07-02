@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "04a1ddaa-8531-4814-8fb5-dc3c36b62352",
+  "lecture_uuid": "8cf10f70-b539-4544-9444-7bd6b649b51e",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 9,
+    "total_duration_seconds": 2010,
+    "interactive_slide_indices": [
+      6,
+      8
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "8ab106c8-085b-44f5-b272-c51bdae0f29d",
+      "slide_number": 1,
+      "title": "Content Marketing Strategy: Blogs, Articles, Videos, and Infographics",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Content Marketing Strategy: Blogs, Articles, Videos, and Infographics"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "Content marketing is creating valuable, relevant content to attract and retain audiences. Types for India: BLOGS/ARTICLE"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Content Marketing Strategy: Blogs, Articles, Videos, and Infographics"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing Content marketing is creating valuable, relevant content to attract and retain audiences. Types for India: BLOGS/ARTICLE"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Welcome to Content Marketing Strategy: Blogs, Articles, Videos, and Infographics. Today we explore how digital marketing transforms business strategy in the Indian context."
+      ]
+    },
+    {
+      "slide_uuid": "13e5759a-d561-47e4-98a6-de6487aff413",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO5.1: Develop a content marketing strategy covering content types (blogs, videos, info",
+            "LO5.2: Analyse Indian content success stories: Zerodha Varsity (financial literacy), Am",
+            "LO5.3: Create content that resonates with Indian audiences across regional, cultural, a"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Develop a content marketing strategy covering content types (blogs, videos, info",
+              "Analyse Indian content success stories: Zerodha Varsity (financial literacy), Am",
+              "Create content that resonates with Indian audiences across regional, cultural, a"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "3acbc2ed-8d52-4c86-9837-2fc7b4dafaa4",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Content marketing is creating valuable, relevant content to attract and retain audiences. Types for India: BLOGS/ARTICLES \u2014 Zerodha Varsity is India's most successful content marketing asset, acquiring millions of customers without advertising. VIDEOS \u2014 India is YouTube's largest market (450M+ MAU). Mamaearth and Zomato dominate short-form video."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Content marketing is creating valuable, relevant content to attract and retain audiences. Types for India: BLOGS/ARTICLES \u2014 Zerodha Varsity is India's most successful content marketing asset, acquiring millions of customers without advertising. VIDEOS \u2014 India is YouTube's largest market (450M+ MAU). Mamaearth and Zomato dominate short-form video."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "0f004b82-0db2-49f7-b6f6-669cd2cee52d",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "INFOGRAPHICS \u2014 CRED's annual reports generate PR coverage through data journalism. PODCASTS \u2014 30%+ CAGR growth. UGC \u2014 Indians trust peer reviews 12x more than brand claims. The 80/20 rule: 80% educational/entertaining, 20% promotional. Amul's topical ads have been part of Indian cultural conversation since 1966."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "INFOGRAPHICS \u2014 CRED's annual reports generate PR coverage through data journalism. PODCASTS \u2014 30%+ CAGR growth. UGC \u2014 Indians trust peer reviews 12x more than brand claims. The 80/20 rule: 80% educational/entertaining, 20% promotional. Amul's topical ads have been part of Indian cultural conversation since 1966."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "f21e1b70-f0dd-4d93-9909-c6cb7ba4634f",
+      "slide_number": 5,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "38de8361-dfc8-4647-81a6-64e35ad3f73c",
+      "slide_number": 6,
+      "title": "Interactive: Content Creation Sprint",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "In teams, draft a blog post, Instagram carousel script, and video storyboard for a given Indian brand. Peer review for cultural relevance."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "In teams, draft a blog post, Instagram carousel script, and video storyboard for a given Indian brand. Peer review for cultural relevance."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1200
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. In teams, draft a blog post, Instagram carousel script, and video storyboard for a given Indian brand. Peer review for cultural relevance. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "c60cf68c-baf4-442f-9bc8-71beb067e2f6",
+      "slide_number": 7,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Halvorson, K. & Rach, M. (2012). Content Strategy for the Web. New Riders."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Halvorson, K. & Rach, M. (2012). Content Strategy for the Web. New Riders."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "b3e09300-f7f9-4461-8cb5-8044fb5e99a9",
+      "slide_number": 8,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO5.1: Develop a content marketing strategy covering content types (blogs, videos, infographics, podcasts),",
+            "LO5.2: Analyse Indian content success stories: Zerodha Varsity (financial literacy), Amul's topical ads (cu",
+            "LO5.3: Create content that resonates with Indian audiences across regional, cultural, and linguistic divers"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Develop a content marketing strategy covering content types (blogs, videos, infographics, podcasts),",
+              "Analyse Indian content success stories: Zerodha Varsity (financial literacy), Amul's topical ads (cu",
+              "Create content that resonates with Indian audiences across regional, cultural, and linguistic divers"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "a8aae594-599f-49aa-9cf9-366a5c3c27ff",
+      "slide_number": 9,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: SEO: On-page, Off-page, Technical SEO, and Content Curation. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview SEO: On-page, Off-page, Technical SEO, and Content Curation Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

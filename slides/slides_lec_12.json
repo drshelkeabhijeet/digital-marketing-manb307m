@@ -1,0 +1,390 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "e2ee2263-b076-48b9-9f80-3a8dbafde7b6",
+  "lecture_uuid": "d5adaa35-72e3-48c1-9982-c3ccf2100cad",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 10,
+    "total_duration_seconds": 1830,
+    "interactive_slide_indices": [
+      7,
+      9
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "69f9cbf7-6b9d-4490-a628-a414ce840eb4",
+      "slide_number": 1,
+      "title": "Ad Copywriting for Search Ads and Optimising Campaign Performance",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Ad Copywriting for Search Ads and Optimising Campaign Performance"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "Responsive Search Ads (RSAs): 15 headlines (30 chars each), 4 descriptions (90 chars each). AIDA for search: Attention ("
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Ad Copywriting for Search Ads and Optimising Campaign Performance"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing Responsive Search Ads (RSAs): 15 headlines (30 chars each), 4 descriptions (90 chars each). AIDA for search: Attention ("
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Welcome to Ad Copywriting for Search Ads and Optimising Campaign Performance. Today we explore how digital marketing transforms business strategy in the Indian context."
+      ]
+    },
+    {
+      "slide_uuid": "e758023f-31f7-4186-b0a7-9eb87e9860b7",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO12.1: Write high-performing RSA ad copy: headlines (15 max), descriptions (4 max), inc",
+            "LO12.2: Optimise campaign performance: interpret CTR, conversion rate, CPA, impression s",
+            "LO12.3: Apply A/B testing to search ads \u2014 testing headlines, descriptions, CTAs, and lan"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Write high-performing RSA ad copy: headlines (15 max), descriptions (4 max), inc",
+              "Optimise campaign performance: interpret CTR, conversion rate, CPA, impression s",
+              "Apply A/B testing to search ads \u2014 testing headlines, descriptions, CTAs, and lan"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "be4bbd23-b16f-47b4-b384-e5973093c34f",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Responsive Search Ads (RSAs): 15 headlines (30 chars each), 4 descriptions (90 chars each). AIDA for search: Attention (keyword in headline), Interest (USP), Desire (benefits + social proof), Action (clear CTA)."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Responsive Search Ads (RSAs): 15 headlines (30 chars each), 4 descriptions (90 chars each). AIDA for search: Attention (keyword in headline), Interest (USP), Desire (benefits + social proof), Action (clear CTA)."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "9b2e6691-d60d-458a-9939-f21a84a42bd0",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "INDIAN CONSUMER PSYCHOLOGY: Price sensitivity (mention EMI options), trust signals (ISI Certified, COD Available), family orientation, festival hooks (Diwali/Holi 2-5x conversion lift), Hinglish ('Best phone under 15000? Yahaan dekho!'). OPTIMISATION: Monitor CTR (<1%=poor, 3-5%=good), Conversion Rate (2-5%), CPA vs. Target CPA, Quality Score (<5=fix, 7+=healthy), Impression Share."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "INDIAN CONSUMER PSYCHOLOGY: Price sensitivity (mention EMI options), trust signals (ISI Certified, COD Available), family orientation, festival hooks (Diwali/Holi 2-5x conversion lift), Hinglish ('Best phone under 15000? Yahaan dekho!'). OPTIMISATION: Monitor CTR (<1%=poor, 3-5%=good), Conversion Rate (2-5%), CPA vs. Target CPA, Quality Score (<5=fix, 7+=healthy), Impression Share."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "c0008177-1548-43d5-8c0c-aa63f17a4b79",
+      "slide_number": 5,
+      "title": "Key Drivers & Enablers",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Pause zero-conversion keywords after 50+ clicks. Add negative keywords weekly. A/B test one variable at a time, minimum 100 clicks, 95% confidence."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Pause zero-conversion keywords after 50+ clicks. Add negative keywords weekly. A/B test one variable at a time, minimum 100 clicks, 95% confidence."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore key drivers & enablers."
+      ]
+    },
+    {
+      "slide_uuid": "bda2aed0-909d-4e84-b560-d1c0b2e717be",
+      "slide_number": 6,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "52402c08-fdc9-47bd-b2d6-1f51c3a70157",
+      "slide_number": 7,
+      "title": "Interactive: Ad Copy Workshop",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "Write 3 RSA variations for 'Ayurvedic skincare products online India'. Peer review for keyword inclusion, differentiation, and CTA strength."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "Write 3 RSA variations for 'Ayurvedic skincare products online India'. Peer review for keyword inclusion, differentiation, and CTA strength."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 900
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. Write 3 RSA variations for 'Ayurvedic skincare products online India'. Peer review for keyword inclusion, differentiation, and CTA strength. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "0a752728-fcb1-491b-b2b0-8d4e71d4afdb",
+      "slide_number": 8,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Google Ads. 'About Responsive Search Ads'."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Google Ads. 'About Responsive Search Ads'."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "fd7b11f7-2594-4c8c-ad74-728fff1a040d",
+      "slide_number": 9,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO12.1: Write high-performing RSA ad copy: headlines (15 max), descriptions (4 max), including keywords, ben",
+            "LO12.2: Optimise campaign performance: interpret CTR, conversion rate, CPA, impression share, and Quality Sc",
+            "LO12.3: Apply A/B testing to search ads \u2014 testing headlines, descriptions, CTAs, and landing pages \u2014 with st"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Write high-performing RSA ad copy: headlines (15 max), descriptions (4 max), including keywords, ben",
+              "Optimise campaign performance: interpret CTR, conversion rate, CPA, impression share, and Quality Sc",
+              "Apply A/B testing to search ads \u2014 testing headlines, descriptions, CTAs, and landing pages \u2014 with st"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "742b51e3-92ac-4626-a88e-9aad13f7c4d0",
+      "slide_number": 10,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: Email Marketing Campaigns, Automation, List Building, and Performance Analysis. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview Email Marketing Campaigns, Automation, List Building, and Performance Analysis Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

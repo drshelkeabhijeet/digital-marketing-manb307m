@@ -1,0 +1,456 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "af7b0e2e-911d-48ff-8583-232aef8de8b4",
+  "lecture_uuid": "770a09e5-dfcb-4985-9479-c2b58acb6017",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 12,
+    "total_duration_seconds": 2070,
+    "interactive_slide_indices": [
+      9,
+      11
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "1ad3a969-2843-4965-9e25-b4e83669179d",
+      "slide_number": 1,
+      "title": "Definition, Evolution and Traditional vs. Digital Marketing",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Definition, Evolution and Traditional vs. Digital Marketing"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "Digital marketing is the application of internet-connected technologies to create, communicate, and deliver value to cus"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Definition, Evolution and Traditional vs. Digital Marketing"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing Digital marketing is the application of internet-connected technologies to create, communicate, and deliver value to cus"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Welcome to Definition, Evolution and Traditional vs. Digital Marketing. Today we explore how digital marketing transforms business strategy in the Indian context."
+      ]
+    },
+    {
+      "slide_uuid": "2f7d854f-a68a-4fc0-b241-bf7b48f5e061",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO1.1: Define digital marketing and trace its evolution from Web 1.0 to Web 3.0, includ",
+            "LO1.2: Compare traditional marketing (print, TV, outdoor) against digital marketing on ",
+            "LO1.3: Identify the key drivers that accelerated India's shift to digital: affordable s"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Define digital marketing and trace its evolution from Web 1.0 to Web 3.0, includ",
+              "Compare traditional marketing (print, TV, outdoor) against digital marketing on ",
+              "Identify the key drivers that accelerated India's shift to digital: affordable s"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "0f8c2d8d-79c1-45fd-8706-c9a7caf2f551",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Digital marketing is the application of internet-connected technologies to create, communicate, and deliver value to customers. Its evolution spans three eras: Web 1.0 (static brochure websites, 1990s), Web 2.0 (interactive, user-generated content, social media, 2000s), and Web 3.0 (semantic web, AI-driven personalisation, blockchain, present)."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Digital marketing is the application of internet-connected technologies to create, communicate, and deliver value to customers. Its evolution spans three eras: Web 1.0 (static brochure websites, 1990s), Web 2.0 (interactive, user-generated content, social media, 2000s), and Web 3.0 (semantic web, AI-driven personalisation, blockchain, present)."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "e84fc440-be6c-4885-949c-2a94b4132e7f",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "In India, the digital marketing landscape was fundamentally reshaped by the 'Jio moment' of 2016 \u2014 Reliance Jio's entry slashed data prices by over 90%, making India home to the world's cheapest mobile data. This, combined with the government's 'Digital India' campaign and UPI-based payment infrastructure, created the conditions for a massive digital consumer base."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "In India, the digital marketing landscape was fundamentally reshaped by the 'Jio moment' of 2016 \u2014 Reliance Jio's entry slashed data prices by over 90%, making India home to the world's cheapest mobile data. This, combined with the government's 'Digital India' campaign and UPI-based payment infrastructure, created the conditions for a massive digital consumer base."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "5ae1707e-67d9-4119-ae73-c04f291780b2",
+      "slide_number": 5,
+      "title": "Key Drivers & Enablers",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "By 2025, India had over 900 million internet users, with rural India accounting for the majority of new adopters."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "By 2025, India had over 900 million internet users, with rural India accounting for the majority of new adopters."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore key drivers & enablers."
+      ]
+    },
+    {
+      "slide_uuid": "ca775865-0ce7-4db0-bc00-360b1ee449d8",
+      "slide_number": 6,
+      "title": "Comparison & Strategic Contrast",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Traditional marketing relies on one-way broadcast channels (TV commercials, newspaper ads, billboards, radio) where message reach is broad but targeting is crude and measurement is indirect. Digital marketing offers two-way engagement, granular audience segmentation, real-time performance tracking, and cost structures that scale from zero-budget organic to multi-crore paid campaigns."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Traditional marketing relies on one-way broadcast channels (TV commercials, newspaper ads, billboards, radio) where message reach is broad but targeting is crude and measurement is indirect. Digital marketing offers two-way engagement, granular audience segmentation, real-time performance tracking, and cost structures that scale from zero-budget organic to multi-crore paid campaigns."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore comparison & strategic contrast."
+      ]
+    },
+    {
+      "slide_uuid": "246cbd09-f84c-49f6-851b-557e9f589b02",
+      "slide_number": 7,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "01ecf566-d0b8-4bdf-89d7-a358b52ebfbc",
+      "slide_number": 8,
+      "title": "Core Mechanisms & Principles",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "The shift is not about replacement \u2014 it's about integration. Successful Indian brands like Titan and Tanishq blend traditional trust signals (TVCs during IPL, print in regional dailies) with digital engagement (Instagram reels, Google Shopping ads, WhatsApp commerce)."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "The shift is not about replacement \u2014 it's about integration. Successful Indian brands like Titan and Tanishq blend traditional trust signals (TVCs during IPL, print in regional dailies) with digital engagement (Instagram reels, Google Shopping ads, WhatsApp commerce)."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of core mechanisms & principles."
+      ]
+    },
+    {
+      "slide_uuid": "42fe62ce-8007-4eec-a647-5b1bf31f5078",
+      "slide_number": 9,
+      "title": "Interactive: Comparative Analysis Exercise",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "Students pick a real Indian brand (e.g., Amul, Parle-G) and map its marketing mix across traditional and digital channels. Present findings in pairs."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "Students pick a real Indian brand (e.g., Amul, Parle-G) and map its marketing mix across traditional and digital channels. Present findings in pairs."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 900
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. Students pick a real Indian brand (e.g., Amul, Parle-G) and map its marketing mix across traditional and digital channels. Present findings in pairs. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "2ef79ad8-001b-4cdf-bfa9-c60e5cec883d",
+      "slide_number": 10,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Chaffey, D. & Ellis-Chadwick, F. (2019). Digital Marketing: Strategy, Implementation, and Practice. Pearson. Chapters 1-"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Chaffey, D. & Ellis-Chadwick, F. (2019). Digital Marketing: Strategy, Implementation, and Practice. Pearson. Chapters 1-"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "746544de-41a2-43d0-ad72-49e7a9a82bad",
+      "slide_number": 11,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO1.1: Define digital marketing and trace its evolution from Web 1.0 to Web 3.0, including India's digital ",
+            "LO1.2: Compare traditional marketing (print, TV, outdoor) against digital marketing on reach, cost, measura",
+            "LO1.3: Identify the key drivers that accelerated India's shift to digital: affordable smartphones, cheapest"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Define digital marketing and trace its evolution from Web 1.0 to Web 3.0, including India's digital ",
+              "Compare traditional marketing (print, TV, outdoor) against digital marketing on reach, cost, measura",
+              "Identify the key drivers that accelerated India's shift to digital: affordable smartphones, cheapest"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "b5122eb6-7c3a-4061-84ad-ad4551d485fa",
+      "slide_number": 12,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: Digital Marketing Channels: Search, Social, Email, Content, and Affiliate. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview Digital Marketing Channels: Search, Social, Email, Content, and Affiliate Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

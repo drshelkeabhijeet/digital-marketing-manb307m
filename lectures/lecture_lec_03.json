@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "27f8b559-ccdf-4c0a-bda1-b98d0cab266e",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_03",
+  "lecture_title": "Strategy, Role in Business, Metrics, and KPIs",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.1"
+  ],
+  "content": "A digital marketing strategy is a structured plan connecting business goals to measurable digital actions. The SOSTAC framework (PR Smith): Situation (where are we now?), Objectives (where do we want to be?), Strategy (how do we get there?), Tactics (specific tools), Action (who does what), Control (measurement).\n\nEssential KPIs for the Indian market: CTR: Search ads 3-5%, display 0.3-0.5%. CPC: Google India Rs. 15-40. CPA: E-commerce Rs. 200-800; B2B SaaS Rs. 2000-8000. ROAS: Healthy e-commerce 4x-8x. CAC: D2C brands target CAC < 1/3 of CLV. CLV: Nykaa beauty customer ~Rs. 5000-8000. Conversion Rate: Indian e-commerce 1.5-3%; well-optimised 3-6%.\n\nThe strategic role extends beyond sales. Zomato uses digital for brand building, customer retention (Zomato Gold), market intelligence (order data for cloud kitchen locations), and investor communication (digital annual reports).",
+  "learning_objectives": [
+    {
+      "lo_uuid": "b6320a53-2047-4cc5-b142-49b84538664d",
+      "lo_id": "LO3.1",
+      "statement": "Construct a digital marketing strategy using the SOSTAC framework (Situation, Objectives, Strategy, Tactics, Action, Control) applied to an Indian SME context.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "0056f463-e9aa-4c05-8fcb-5ba6d4d38d71",
+      "lo_id": "LO3.2",
+      "statement": "Identify and interpret key digital marketing KPIs \u2014 CTR, CPC, CPA, ROAS, CAC, CLV, Engagement Rate, Conversion Rate \u2014 with benchmark ranges for Indian e-commerce.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "3bcecf10-37ed-4958-9acb-baf04900d59a",
+      "lo_id": "LO3.3",
+      "statement": "Evaluate the strategic role of digital marketing in business growth, using case data from Indian unicorns like Nykaa, Zomato, and Dream11.",
+      "blooms_level": "evaluate"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Strategy, Role in Business, Metrics, and KPIs"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "ba68274e-22e7-43d5-ad2e-576b3e134a9c",
+      "component_type": "KPI Dashboard Exercise",
+      "description": "Given a fictional Indian D2C brand's campaign data, students compute ROAS, CAC, and conversion rates, then diagnose which channels to scale or cut.",
+      "duration_minutes": 20
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "ff62aead-2990-47c1-afa3-c18b9a500779",
+      "reference_citations": "Chaffey, D. (2019). Digital Marketing. Pearson. Chapter 4: Digital Marketing Strategy.",
+      "reading_type": "Textbook"
+    }
+  ]
+}

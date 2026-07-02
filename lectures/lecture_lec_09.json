@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "8c17161d-7291-4af7-a312-b43460491b39",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_09",
+  "lecture_title": "Paid Social Media Advertising: Facebook, Instagram, and LinkedIn Ads",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.2",
+    "307M.3"
+  ],
+  "content": "META ADS (Facebook + Instagram): Reaches 500M+ in India. Campaign objectives: Awareness, Consideration, Conversion. Audience targeting: Core (location, demographics, interests), Custom (retargeting via Pixel), Lookalike (1-5% similarity to best customers). Indian cost benchmarks: CPC Rs. 8-25 (fashion/beauty), CPM Rs. 150-400, CPA Rs. 200-600 (D2C). Carousel ads outperform single-image by 30-50%. LINKEDIN ADS: CPC Rs. 200-500, higher quality B2B audience. Sponsored Content for thought leadership, Message Ads for high-ticket outreach, Lead Gen Forms. The 3-3-3 Testing Rule: 3 creatives \u00d7 3 audiences \u00d7 3 days, then scale winners.",
+  "learning_objectives": [
+    {
+      "lo_uuid": "5ace9c14-6d03-4fc4-a668-b7566f99d123",
+      "lo_id": "LO9.1",
+      "statement": "Configure a Meta Ads campaign: objective selection, audience targeting (demographic, interest, lookalike, retargeting), budget setting, and ad creative specs.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "bc7ed077-66d5-47e6-8012-6c80ae319a48",
+      "lo_id": "LO9.2",
+      "statement": "Compare Meta Ads Manager vs. LinkedIn Campaign Manager \u2014 when to use which, Indian cost benchmarks (CPC, CPM), and audience quality differences.",
+      "blooms_level": "analyze"
+    },
+    {
+      "lo_uuid": "20917647-792f-40db-a5a6-15d26d45944b",
+      "lo_id": "LO9.3",
+      "statement": "Calculate ROAS and optimise a paid social campaign using A/B testing of creatives, audiences, and placements \u2014 with Indian benchmark data.",
+      "blooms_level": "apply"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Paid Social Media Advertising: Facebook, Instagram, and LinkedIn Ads"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "2fe04697-aace-4101-abac-d35e2190cb03",
+      "component_type": "Ads Manager Simulation",
+      "description": "In Meta Ads Manager sandbox, students set up a mock campaign for an Indian D2C brand \u2014 audience, budget, creatives, KPIs.",
+      "duration_minutes": 20
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "45b81a87-c432-4179-a887-9b3c3391284f",
+      "reference_citations": "Meta for Business. 'Facebook Ads Guide'. business.facebook.com.",
+      "reading_type": "Official Documentation"
+    }
+  ]
+}

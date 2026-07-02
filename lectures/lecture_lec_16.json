@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "dc118934-2c15-464e-a4df-31d3e431d764",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_16",
+  "lecture_title": "Future Trends: AI, Machine Learning, Voice Search, and Video Marketing",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.4"
+  ],
+  "content": "AI is a present reality, not future. GENERATIVE AI: Indian D2C brands use ChatGPT/Jasper for product descriptions at scale. PREDICTIVE ANALYTICS: Zomato analyses 100M+ orders/month for personalised recommendations. PROGRAMMATIC: 40%+ of Indian digital ad spend. AI PERSONALISATION: Amazon India drives 35% revenue from recommendations. VOICE SEARCH: India is ground zero \u2014 22 languages, 45%+ voice queries by 2027. Vernacular voice: farmers asking about crop prices in Marathi. VIDEO: Live commerce projected $5B by 2025. Shoppable video collapses 'see ad to buy' into one tap. THE BHARAT USER: 70% of next 300M internet users from rural India, non-English. ETHICS: DPDP Act is just the start. In an AI-saturated world, authenticity is the most scarce resource \u2014 fewer, better messages; honest claims; genuine value.",
+  "learning_objectives": [
+    {
+      "lo_uuid": "a53d31ed-4032-4951-81ff-a7d2a1b8cd50",
+      "lo_id": "LO16.1",
+      "statement": "Evaluate AI/ML impact on marketing: generative AI for content, predictive analytics, programmatic ad buying, and AI-driven personalisation \u2014 with Indian examples.",
+      "blooms_level": "evaluate"
+    },
+    {
+      "lo_uuid": "afaccb18-33bf-44a2-a0be-f927ce70a5db",
+      "lo_id": "LO16.2",
+      "statement": "Assess voice search growth in India (45%+ by 2027, vernacular-driven) and implications for SEO, content strategy, and e-commerce.",
+      "blooms_level": "evaluate"
+    },
+    {
+      "lo_uuid": "bbae31b4-dc31-4643-b217-a833a871b027",
+      "lo_id": "LO16.3",
+      "statement": "Analyse the video marketing revolution: short-form dominance, live commerce ($5B Indian market by 2025), shoppable video, and interactive content.",
+      "blooms_level": "analyze"
+    },
+    {
+      "lo_uuid": "514d2109-85f3-4abf-b027-3fbf311a51e7",
+      "lo_id": "LO16.4",
+      "statement": "Forecast India's digital marketing landscape 2025-2030: regulation, consolidation, the Bharat user, and ethical responsibilities in an AI-augmented world.",
+      "blooms_level": "evaluate"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Future Trends: AI, Machine Learning, Voice Search, and Video Marketing"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "9aaa0a86-d9aa-432f-83ab-81ab2d509ac3",
+      "component_type": "Future-Ready Strategy Pitch",
+      "description": "Teams pick an Indian brand, pitch a 2027 digital strategy incorporating AI, voice, and video trends \u2014 specific tools, budget, metrics. 5-min presentations.",
+      "duration_minutes": 25
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "56b80020-9af8-41d6-89d3-4a4db6bbe281",
+      "reference_citations": "Kotler, P. et al. (2021). Marketing 5.0: Technology for Humanity. Wiley.",
+      "reading_type": "Reference"
+    }
+  ]
+}

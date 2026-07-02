@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "ab24bc8a-aecf-42d5-bc38-676ff1c854fb",
+  "lecture_uuid": "b7baf7ab-2a2c-4369-952a-09ee541dd901",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 9,
+    "total_duration_seconds": 2010,
+    "interactive_slide_indices": [
+      6,
+      8
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "84a53fe1-57af-4312-b0dd-52efd3c4c52c",
+      "slide_number": 1,
+      "title": "Creating an Effective Website for Digital Marketing",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Creating an Effective Website for Digital Marketing"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "A brand's website is the only digital asset it fully controls. Key principles: 1. MOBILE-FIRST: India has 70%+ mobile tr"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Creating an Effective Website for Digital Marketing"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing A brand's website is the only digital asset it fully controls. Key principles: 1. MOBILE-FIRST: India has 70%+ mobile tr"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Welcome to Creating an Effective Website for Digital Marketing. Today we explore how digital marketing transforms business strategy in the Indian context."
+      ]
+    },
+    {
+      "slide_uuid": "31360486-4b91-4b12-9c82-996de91739d2",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO4.1: Identify essential design elements of a high-converting marketing website: infor",
+            "LO4.2: Apply UX/UI principles \u2014 F-pattern/Z-pattern reading, Hick's law on choice reduc",
+            "LO4.3: Evaluate website performance using Core Web Vitals (LCP, FID, CLS) and Google's "
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Identify essential design elements of a high-converting marketing website: infor",
+              "Apply UX/UI principles \u2014 F-pattern/Z-pattern reading, Hick's law on choice reduc",
+              "Evaluate website performance using Core Web Vitals (LCP, FID, CLS) and Google's "
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "ab0d6a66-6789-4f06-99a4-521f40bbaa1a",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "A brand's website is the only digital asset it fully controls. Key principles: 1. MOBILE-FIRST: India has 70%+ mobile traffic. Flipkart's PWA increased conversions by 70%. 2. PAGE SPEED: On Indian 3G/4G connections, 1-second delay = 7% conversion loss. 3. TRUST SIGNALS: SSL, payment partner logos (Razorpay, Paytm), customer photos, 'Made in India' markers. 4."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "A brand's website is the only digital asset it fully controls. Key principles: 1. MOBILE-FIRST: India has 70%+ mobile traffic. Flipkart's PWA increased conversions by 70%. 2. PAGE SPEED: On Indian 3G/4G connections, 1-second delay = 7% conversion loss. 3. TRUST SIGNALS: SSL, payment partner logos (Razorpay, Paytm), customer photos, 'Made in India' markers. 4."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "c0318741-e995-4d18-ad67-78c9fd257ee4",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "CORE WEB VITALS: LCP <2.5s, FID <100ms, CLS <0.1. 5. MULTILINGUAL: ShareChat and DailyHunt built billion-dollar businesses serving vernacular audiences."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "CORE WEB VITALS: LCP <2.5s, FID <100ms, CLS <0.1. 5. MULTILINGUAL: ShareChat and DailyHunt built billion-dollar businesses serving vernacular audiences."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "3a0ddd19-aa09-480c-bdf6-0943764e38f5",
+      "slide_number": 5,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "b790657a-5300-4e76-8fca-24771d83923c",
+      "slide_number": 6,
+      "title": "Interactive: Website Audit Lab",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "Students audit a live Indian e-commerce website (Lenskart, Sugar Cosmetics) using Google PageSpeed Insights and mobile-responsiveness checklist."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "Students audit a live Indian e-commerce website (Lenskart, Sugar Cosmetics) using Google PageSpeed Insights and mobile-responsiveness checklist."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1200
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. Students audit a live Indian e-commerce website (Lenskart, Sugar Cosmetics) using Google PageSpeed Insights and mobile-responsiveness checklist. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "44c88c61-1ce6-4c27-a95d-aaaf9cd2a232",
+      "slide_number": 7,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Krug, S. (2014). Don't Make Me Think, Revisited. New Riders."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Krug, S. (2014). Don't Make Me Think, Revisited. New Riders."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "1dadffb3-07dc-4916-b635-de792bd9afe5",
+      "slide_number": 8,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO4.1: Identify essential design elements of a high-converting marketing website: information architecture,",
+            "LO4.2: Apply UX/UI principles \u2014 F-pattern/Z-pattern reading, Hick's law on choice reduction, visual hierarc",
+            "LO4.3: Evaluate website performance using Core Web Vitals (LCP, FID, CLS) and Google's mobile-first indexin"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Identify essential design elements of a high-converting marketing website: information architecture,",
+              "Apply UX/UI principles \u2014 F-pattern/Z-pattern reading, Hick's law on choice reduction, visual hierarc",
+              "Evaluate website performance using Core Web Vitals (LCP, FID, CLS) and Google's mobile-first indexin"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "048c2762-8d19-4f57-b5f6-7e130888577d",
+      "slide_number": 9,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: Content Marketing Strategy: Blogs, Articles, Videos, and Infographics. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview Content Marketing Strategy: Blogs, Articles, Videos, and Infographics Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

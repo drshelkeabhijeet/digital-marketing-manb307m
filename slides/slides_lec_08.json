@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "4093d75f-1f68-45c9-8a76-b32372757521",
+  "lecture_uuid": "15ed6862-4b93-4127-8bb1-c3599156012f",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 9,
+    "total_duration_seconds": 2010,
+    "interactive_slide_indices": [
+      6,
+      8
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "2bcd32ec-b9a9-4403-a775-92a9e270add1",
+      "slide_number": 1,
+      "title": "Social Media Strategy and Creating Engaging Content",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Social Media Strategy and Creating Engaging Content"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "Content strategy framework: Define 3-5 content pillars, plan 2-4 weeks ahead, map to cultural moments (Diwali, Holi, Eid"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Social Media Strategy and Creating Engaging Content"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing Content strategy framework: Define 3-5 content pillars, plan 2-4 weeks ahead, map to cultural moments (Diwali, Holi, Eid"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Welcome to Social Media Strategy and Creating Engaging Content. Today we explore how digital marketing transforms business strategy in the Indian context."
+      ]
+    },
+    {
+      "slide_uuid": "4484365e-03d6-4906-964d-8ba58cda1231",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO8.1: Design a 30-day social media content calendar balancing content pillars (educati",
+            "LO8.2: Create platform-native content: Instagram Reel, LinkedIn carousel, Twitter threa",
+            "LO8.3: Analyse why Indian campaigns went viral: Fevicol's 'Todo Nahi Jodo', Surf Excel'"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Design a 30-day social media content calendar balancing content pillars (educati",
+              "Create platform-native content: Instagram Reel, LinkedIn carousel, Twitter threa",
+              "Analyse why Indian campaigns went viral: Fevicol's 'Todo Nahi Jodo', Surf Excel'"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "b1c138ea-1507-422a-9360-484cd05a1a73",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Content strategy framework: Define 3-5 content pillars, plan 2-4 weeks ahead, map to cultural moments (Diwali, Holi, Eid \u2014 engagement peaks). The 70-20-10 rule: 70% established formats, 20% iterations, 10% experimental. PLATFORM-NATIVE CREATION: Reels need hook in 1.5 seconds + trending audio + on-screen captions. LinkedIn carousels: 'X lessons from Y', data-driven insights."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Content strategy framework: Define 3-5 content pillars, plan 2-4 weeks ahead, map to cultural moments (Diwali, Holi, Eid \u2014 engagement peaks). The 70-20-10 rule: 70% established formats, 20% iterations, 10% experimental. PLATFORM-NATIVE CREATION: Reels need hook in 1.5 seconds + trending audio + on-screen captions. LinkedIn carousels: 'X lessons from Y', data-driven insights."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "804a16fe-77ed-4344-903a-161093993fec",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Twitter threads: strong opening tweet, 5-10 tweets building argument. YouTube Shorts: quick tips, behind-the-scenes. WHAT GOES VIRAL IN INDIA: Emotional resonance (Surf Excel Ramzan ad), humour + self-awareness (CRED), cultural timing (Fevicol festive ads), local language, nostalgia (Paper Boat)."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Twitter threads: strong opening tweet, 5-10 tweets building argument. YouTube Shorts: quick tips, behind-the-scenes. WHAT GOES VIRAL IN INDIA: Emotional resonance (Surf Excel Ramzan ad), humour + self-awareness (CRED), cultural timing (Fevicol festive ads), local language, nostalgia (Paper Boat)."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "949cddf5-1498-4d17-ba66-61d3be39cff4",
+      "slide_number": 5,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "80bbb98a-5625-4639-8199-1ce8dc3672bb",
+      "slide_number": 6,
+      "title": "Interactive: Content Calendar Sprint",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "Teams draft a one-week content calendar (3 posts per platform, 2 platforms) for a real Indian brand. Pitch to class."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "Teams draft a one-week content calendar (3 posts per platform, 2 platforms) for a real Indian brand. Pitch to class."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1200
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. Teams draft a one-week content calendar (3 posts per platform, 2 platforms) for a real Indian brand. Pitch to class. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "ed950f61-ca81-47ec-bc8e-2741b04af773",
+      "slide_number": 7,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "McDonald, J. (2023). Social Media Marketing Workbook."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "McDonald, J. (2023). Social Media Marketing Workbook."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "de131acf-c6c5-4081-b050-fb672acc79e8",
+      "slide_number": 8,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO8.1: Design a 30-day social media content calendar balancing content pillars (educational, entertaining, ",
+            "LO8.2: Create platform-native content: Instagram Reel, LinkedIn carousel, Twitter thread, YouTube Short \u2014 a",
+            "LO8.3: Analyse why Indian campaigns went viral: Fevicol's 'Todo Nahi Jodo', Surf Excel's 'Daag Acche Hain',"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Design a 30-day social media content calendar balancing content pillars (educational, entertaining, ",
+              "Create platform-native content: Instagram Reel, LinkedIn carousel, Twitter thread, YouTube Short \u2014 a",
+              "Analyse why Indian campaigns went viral: Fevicol's 'Todo Nahi Jodo', Surf Excel's 'Daag Acche Hain',"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "368359ff-f75f-49ad-92b7-692ef8211f2d",
+      "slide_number": 9,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: Paid Social Media Advertising: Facebook, Instagram, and LinkedIn Ads. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview Paid Social Media Advertising: Facebook, Instagram, and LinkedIn Ads Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

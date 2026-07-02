@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "96eeb2d4-aa8e-4281-a5c3-4c1eda8fe8df",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_14",
+  "lecture_title": "Google Analytics, Web Analytics Tools, and Campaign Tracking",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.2",
+    "307M.3"
+  ],
+  "content": "GA4 represents a shift from session-based to event-based measurement. KEY REPORTS: Acquisition (where users come from \u2014 WhatsApp often appears under Direct), Engagement (pages, events, conversions), Monetisation (e-commerce funnel), Retention (cohort analysis), Demographics (metro vs. tier-2 city behaviour differences), Tech (75/25 mobile/desktop split). UTM PARAMETERS: utm_source, utm_medium, utm_campaign, utm_content, utm_term \u2014 critical for campaign attribution. INDIAN CHALLENGES: Mobile network variability, shared devices (one GA4 'user' = 3-4 actual people), offline-to-online purchases (track via coupon codes, QR codes). Alternatives: Mixpanel/Amplitude (product analytics), Hotjar/Clarity (heatmaps/session recordings), Matomo (self-hosted).",
+  "learning_objectives": [
+    {
+      "lo_uuid": "247f24dc-8af9-461c-9403-8e4998bf68fb",
+      "lo_id": "LO14.1",
+      "statement": "Configure Google Analytics 4 (GA4): set up property, data streams, events, conversions, and UTM parameters \u2014 for an Indian e-commerce website.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "8aaccd83-f97b-4f56-9c75-0458f5e83f38",
+      "lo_id": "LO14.2",
+      "statement": "Interpret GA4 reports: acquisition, engagement, monetisation, retention \u2014 drawing actionable insights for campaign optimisation.",
+      "blooms_level": "analyze"
+    },
+    {
+      "lo_uuid": "27317d05-1f53-4e22-843b-7721b04c2e99",
+      "lo_id": "LO14.3",
+      "statement": "Compare analytics platforms: GA4 vs. Adobe Analytics vs. Mixpanel vs. Amplitude \u2014 selecting based on business type and budget in Indian context.",
+      "blooms_level": "evaluate"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Google Analytics, Web Analytics Tools, and Campaign Tracking"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "d290e8c8-7a28-4edc-9c32-faadd9923013",
+      "component_type": "GA4 Hands-on Workshop",
+      "description": "Using Google's GA4 demo account, students explore reports, find top acquisition channels, identify highest-converting pages, and present 3 insights.",
+      "duration_minutes": 20
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "7edb2bb5-833c-4fbe-9db6-d30ce169cc5a",
+      "reference_citations": "Hemann, C. & Burbary, K. (2018). Digital Marketing Analytics. Que Publishing.",
+      "reading_type": "Textbook"
+    }
+  ]
+}

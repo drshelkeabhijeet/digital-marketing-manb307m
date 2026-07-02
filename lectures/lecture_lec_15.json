@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "3f5f157d-469b-4e86-ab8c-0afb1f53bf99",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_15",
+  "lecture_title": "Conversion Rate Optimisation (CRO), A/B Testing, and Data-Driven Marketing",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.2",
+    "307M.3"
+  ],
+  "content": "CRO increases the percentage of visitors who convert. PROCESS: Research (quantitative analytics + qualitative surveys), Hypothesis formulation ('Because we observed X, we believe Y will result in Z'), Prioritisation (PIE: Potential \u00d7 Importance \u00d7 Ease). A/B TESTING: 50/50 split, one variable at a time, 95% confidence, minimum 2 business cycles, never peek. Indian case: Flipkart's checkout optimisation (save card + pre-fill addresses) reduced checkout from 90s to 40s, improving mobile conversion 11%. DATA-DRIVEN MARKETING MATURITY: Nascent (SMEs, Excel-based), Developing (startups, GA + CRM), Advanced (enterprises, CDP + predictive models). Indian skill gap: 1.5M needed, <400K available (NASSCOM 2023). Tools: VWO (Indian-founded, global CRO leader).",
+  "learning_objectives": [
+    {
+      "lo_uuid": "d53f662f-5156-4437-93a9-85beab023727",
+      "lo_id": "LO15.1",
+      "statement": "Apply the CRO framework: identify bottlenecks via funnel analysis, formulate hypotheses, design A/B and multivariate tests \u2014 for an Indian e-commerce checkout.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "a250b9c0-eb75-4e78-939e-a6aed8d44e61",
+      "lo_id": "LO15.2",
+      "statement": "Design statistically valid A/B tests: calculate sample size, set 95% confidence, determine duration, and avoid peeking/multiple-variant pitfalls.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "54141876-4bcc-49fd-b639-8646ec511ef3",
+      "lo_id": "LO15.3",
+      "statement": "Evaluate data-driven marketing maturity in Indian organisations \u2014 tools, culture, skill gaps, and the role of CDPs in unifying data silos.",
+      "blooms_level": "evaluate"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Conversion Rate Optimisation (CRO), A/B Testing, and Data-Driven Marketing"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "267c4395-cba0-47ee-9eb2-05b0c373af00",
+      "component_type": "CRO Hypothesis Workshop",
+      "description": "Given a mock product page with analytics, students diagnose conversion blockers, formulate 5 CRO hypotheses, prioritise using PIE framework.",
+      "duration_minutes": 20
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "cd4d81c3-f492-44e7-9d18-f99435bf057c",
+      "reference_citations": "Kohavi, R. et al. 'Online Controlled Experiments at Large Scale'.",
+      "reading_type": "Academic Reference"
+    }
+  ]
+}

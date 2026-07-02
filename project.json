@@ -1,0 +1,14 @@
+{
+  "project_uuid": "9f15f95c-b2f4-4e0c-89ce-c8979eee528d",
+  "owner_profile": "faculty_marketing",
+  "institution": "University of Mumbai",
+  "active_platform_version": "1.3.0",
+  "build_telemetry": {
+    "total_lectures_compiled": 0,
+    "last_validated_at": ""
+  },
+  "dirty_invalidation_matrix": {
+    "course_profile": true,
+    "stale_lecture_nodes": []
+  }
+}

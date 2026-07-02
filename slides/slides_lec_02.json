@@ -1,0 +1,520 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "9bbbca57-bf1c-4087-9aa1-65f71181a64f",
+  "lecture_uuid": "3f13af54-601b-455d-a531-d7ffeeb6b93c",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 14,
+    "total_duration_seconds": 2340,
+    "interactive_slide_indices": [
+      11,
+      13
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "0b4d3dc0-fce1-42dc-8659-36c6c9fceccb",
+      "slide_number": 1,
+      "title": "Digital Marketing Channels: Search, Social, Email, Content, and Affiliate",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Digital Marketing Channels: Search, Social, Email, Content, and Affiliate"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "Digital marketing operates through five interconnected channels:"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Digital Marketing Channels: Search, Social, Email, Content, and Affiliate"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing Digital marketing operates through five interconnected channels:"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Welcome to Digital Marketing Channels: Search, Social, Email, Content, and Affiliate. Today we explore how digital marketing transforms business strategy in the Indian context."
+      ]
+    },
+    {
+      "slide_uuid": "8b352b95-71e6-472b-9769-4e67119cd5bb",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO2.1: Categorise and explain the five core digital marketing channels \u2014 Search, Social",
+            "LO2.2: Analyse how Indian consumer behaviour differs across channels: search intent on "
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Categorise and explain the five core digital marketing channels \u2014 Search, Social",
+              "Analyse how Indian consumer behaviour differs across channels: search intent on "
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 2 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "286695af-70a5-4b7a-a03d-eed8d706027d",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Digital marketing operates through five interconnected channels:"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Digital marketing operates through five interconnected channels:"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "36a44ff6-3f2c-4c76-a536-2792cce3aa79",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "1. SEARCH: Google dominates India with ~98% market share. When a user searches 'best running shoes under 3000', they express commercial intent. Indian brands like HealthKart build massive organic traffic through SEO while supplementing with paid search."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "1. SEARCH: Google dominates India with ~98% market share. When a user searches 'best running shoes under 3000', they express commercial intent. Indian brands like HealthKart build massive organic traffic through SEO while supplementing with paid search."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "7a8f8b42-861e-41e7-b2ed-92499f4cce3b",
+      "slide_number": 5,
+      "title": "Key Drivers & Enablers",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "2. SOCIAL MEDIA: India is the world's largest market for Facebook (~350M users), Instagram (~300M), and WhatsApp (~500M). YouTube reaches over 450M Indians monthly. LinkedIn hosts 110M+ Indian professionals."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "2. SOCIAL MEDIA: India is the world's largest market for Facebook (~350M users), Instagram (~300M), and WhatsApp (~500M). YouTube reaches over 450M Indians monthly. LinkedIn hosts 110M+ Indian professionals."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore key drivers & enablers."
+      ]
+    },
+    {
+      "slide_uuid": "954a95c5-3a49-4def-a367-59d7109cce66",
+      "slide_number": 6,
+      "title": "Comparison & Strategic Contrast",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "3. EMAIL: Email ROI averages Rs. 42 for every Re. 1 spent. Indian SaaS companies like Zoho and Freshworks are global leaders in email marketing tools."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "3. EMAIL: Email ROI averages Rs. 42 for every Re. 1 spent. Indian SaaS companies like Zoho and Freshworks are global leaders in email marketing tools."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore comparison & strategic contrast."
+      ]
+    },
+    {
+      "slide_uuid": "d83f4ed3-5630-49f3-9949-690f9de4ca6e",
+      "slide_number": 7,
+      "title": "Strategic Framework",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "AFFILIATE: Publishers earn commission for driving sales. Indian platforms like CashKaro have built businesses on cashback-driven affiliate models."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "AFFILIATE: Publishers earn commission for driving sales. Indian platforms like CashKaro have built businesses on cashback-driven affiliate models."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These elements form the operational framework for digital marketing."
+      ]
+    },
+    {
+      "slide_uuid": "9601ae62-283a-49aa-8253-bce9df04b1db",
+      "slide_number": 8,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "74c91c4b-95c0-4648-a8f4-efd99662731e",
+      "slide_number": 9,
+      "title": "Core Mechanisms & Principles",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "4. CONTENT: Blogs, videos, podcasts, and infographics pull audiences rather than pushing messages. Zerodha's 'Varsity' has become India's largest investing content platform, driving acquisition with zero ad spend."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "4. CONTENT: Blogs, videos, podcasts, and infographics pull audiences rather than pushing messages. Zerodha's 'Varsity' has become India's largest investing content platform, driving acquisition with zero ad spend."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of core mechanisms & principles."
+      ]
+    },
+    {
+      "slide_uuid": "ab26b388-93af-4569-8675-e557f51c76df",
+      "slide_number": 10,
+      "title": "Industry Structure & Players",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "5. AFFILIATE: Publishers earn commission for driving sales. Indian platforms like CashKaro have built businesses on cashback-driven affiliate models."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "5. AFFILIATE: Publishers earn commission for driving sales. Indian platforms like CashKaro have built businesses on cashback-driven affiliate models."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of industry structure & players."
+      ]
+    },
+    {
+      "slide_uuid": "e8b4ca1e-00fb-47d4-939a-8f04239ba78f",
+      "slide_number": 11,
+      "title": "Interactive: Channel Mapping Workshop",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "For a given Indian startup (e.g., boAt Lifestyle), students design a channel mix across all five digital channels, justifying allocation with target audience rationale."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "For a given Indian startup (e.g., boAt Lifestyle), students design a channel mix across all five digital channels, justifying allocation with target audience rationale."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 900
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. For a given Indian startup (e.g., boAt Lifestyle), students design a channel mix across all five digital channels, justifying allocation with target audience rationale. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "d852f6c2-e557-45de-a35d-40467cf6953d",
+      "slide_number": 12,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Chaffey, D. & Ellis-Chadwick, F. (2019). Digital Marketing. Pearson. Chapter 3."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Chaffey, D. & Ellis-Chadwick, F. (2019). Digital Marketing. Pearson. Chapter 3."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "9b6ca007-2fdb-4a1e-87df-ed9ec9335784",
+      "slide_number": 13,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO2.1: Categorise and explain the five core digital marketing channels \u2014 Search, Social Media, Email, Conte",
+            "LO2.2: Analyse how Indian consumer behaviour differs across channels: search intent on Google (80%+ market "
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Categorise and explain the five core digital marketing channels \u2014 Search, Social Media, Email, Conte",
+              "Analyse how Indian consumer behaviour differs across channels: search intent on Google (80%+ market "
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "d2998a5e-81b9-4a45-8a6e-463c3c87a855",
+      "slide_number": 14,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: Strategy, Role in Business, Metrics, and KPIs. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview Strategy, Role in Business, Metrics, and KPIs Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

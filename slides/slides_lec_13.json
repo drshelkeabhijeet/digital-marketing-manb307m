@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "fb877fe4-3070-4609-8cb7-b7cb6f44c8b3",
+  "lecture_uuid": "12b38855-6091-4a30-93bd-ed9e88851c5d",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 9,
+    "total_duration_seconds": 2010,
+    "interactive_slide_indices": [
+      6,
+      8
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "1382000b-3384-40a8-b821-3c8ff23b8d3c",
+      "slide_number": 1,
+      "title": "Email Marketing Campaigns, Automation, List Building, and Performance Analysis",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Email Marketing Campaigns, Automation, List Building, and Performance Analysis"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "Email has the highest ROI (Rs. 3,600 for every Rs. 100 spent). TYPES: Welcome sequence (50-70% open rates), Promotional "
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Email Marketing Campaigns, Automation, List Building, and Performance Analysis"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing Email has the highest ROI (Rs. 3,600 for every Rs. 100 spent). TYPES: Welcome sequence (50-70% open rates), Promotional "
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Welcome to Email Marketing Campaigns, Automation, List Building, and Performance Analysis. Today we explore how digital marketing transforms business strategy in the Indian context."
+      ]
+    },
+    {
+      "slide_uuid": "ea9b0cfa-8bf9-45af-99da-8cd44ba21c4e",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO13.1: Design email campaigns: welcome sequence, promotional broadcast, abandoned cart ",
+            "LO13.2: Build and segment email lists using lead magnets, progressive profiling, and beh",
+            "LO13.3: Analyse email performance: open rate, CTR, conversion rate, bounce rate, unsubsc"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Design email campaigns: welcome sequence, promotional broadcast, abandoned cart ",
+              "Build and segment email lists using lead magnets, progressive profiling, and beh",
+              "Analyse email performance: open rate, CTR, conversion rate, bounce rate, unsubsc"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "1d9b57d0-9c46-4a09-8db0-b50bb67270f9",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Email has the highest ROI (Rs. 3,600 for every Rs. 100 spent). TYPES: Welcome sequence (50-70% open rates), Promotional broadcasts (segmented for Big Billion Days), Abandoned cart (3-email sequence: reminder \u2192 social proof \u2192 urgency, 70%+ abandonment rate in India), Post-purchase (Amazon's cross-sell emails drive 15-20% repeats), Re-engagement, Transactional (80%+ open rates)."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Email has the highest ROI (Rs. 3,600 for every Rs. 100 spent). TYPES: Welcome sequence (50-70% open rates), Promotional broadcasts (segmented for Big Billion Days), Abandoned cart (3-email sequence: reminder \u2192 social proof \u2192 urgency, 70%+ abandonment rate in India), Post-purchase (Amazon's cross-sell emails drive 15-20% repeats), Re-engagement, Transactional (80%+ open rates)."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "925d397b-0b3d-4aeb-bb56-297ead7c2722",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "LIST BUILDING: Lead magnets, progressive profiling, DPDP Act 2023 compliance (explicit consent, easy opt-out). INDIAN BENCHMARKS: Open rate 18-25% (B2C), CTR 2-5%, CTOR 10-20%, Conversion 1-3%, Bounce <2%, Unsubscribe <0.5%, Spam <0.1%. Tools: Zoho Campaigns (Indian, DPDP-compliant), Mailchimp, Klaviyo. Mobile-first design (60%+ opens on mobile)."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "LIST BUILDING: Lead magnets, progressive profiling, DPDP Act 2023 compliance (explicit consent, easy opt-out). INDIAN BENCHMARKS: Open rate 18-25% (B2C), CTR 2-5%, CTOR 10-20%, Conversion 1-3%, Bounce <2%, Unsubscribe <0.5%, Spam <0.1%. Tools: Zoho Campaigns (Indian, DPDP-compliant), Mailchimp, Klaviyo. Mobile-first design (60%+ opens on mobile)."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "c00353f1-dd7d-4f0f-b30f-e59023c51432",
+      "slide_number": 5,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "b336819d-64ea-4847-b1df-5436c4953be5",
+      "slide_number": 6,
+      "title": "Interactive: Email Sequence Design",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "Draft a 5-email welcome sequence for an Indian online learning platform. Include subject lines, preview text, body outline, CTA."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "Draft a 5-email welcome sequence for an Indian online learning platform. Include subject lines, preview text, body outline, CTA."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1200
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. Draft a 5-email welcome sequence for an Indian online learning platform. Include subject lines, preview text, body outline, CTA. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "baa8f7b5-44d4-4a32-a068-545c1ff30773",
+      "slide_number": 7,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "White, C.S. (2018). Email Marketing Rules."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "White, C.S. (2018). Email Marketing Rules."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "7bb93498-6aab-4048-b191-7bbee3de75c2",
+      "slide_number": 8,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO13.1: Design email campaigns: welcome sequence, promotional broadcast, abandoned cart recovery, and re-eng",
+            "LO13.2: Build and segment email lists using lead magnets, progressive profiling, and behavioural triggers \u2014 ",
+            "LO13.3: Analyse email performance: open rate, CTR, conversion rate, bounce rate, unsubscribe rate, deliverab"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Design email campaigns: welcome sequence, promotional broadcast, abandoned cart recovery, and re-eng",
+              "Build and segment email lists using lead magnets, progressive profiling, and behavioural triggers \u2014 ",
+              "Analyse email performance: open rate, CTR, conversion rate, bounce rate, unsubscribe rate, deliverab"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "0878bb17-4b7f-469a-94b2-54fa145d1fc8",
+      "slide_number": 9,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: Google Analytics, Web Analytics Tools, and Campaign Tracking. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview Google Analytics, Web Analytics Tools, and Campaign Tracking Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

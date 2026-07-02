@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "db3d7c7e-a60b-43a7-a4f7-a5104644c967",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_11",
+  "lecture_title": "Paid Search (Google Ads), Keyword Research, and Campaign Management",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.2"
+  ],
+  "content": "SEM captures demand at the moment of intent. Google Ads campaign structure: Campaign \u2192 Ad Groups \u2192 Keywords + Ads. KEYWORD TYPES: Brand, Generic, Long-tail (best phone under 2000 for running India 2025), Competitor, Vernacular/Hinglish (accha wala earphone). Match types: Broad, Phrase, Exact. THE AUCTION: Ad Rank = Bid \u00d7 Quality Score. Quality Score based on expected CTR, ad relevance, landing page experience. Actual CPC = (competitor's Ad Rank / your QS) + Rs. 0.01. Indian CPC benchmarks: Education Rs. 30-80, E-commerce Rs. 8-30, Insurance Rs. 80-250. Negative keywords, ad extensions (+10-15% CTR), geotargeting, ad scheduling, device adjustments.",
+  "learning_objectives": [
+    {
+      "lo_uuid": "3b3ff1ee-6cfa-41d7-bc4b-fa9c4885f360",
+      "lo_id": "LO11.1",
+      "statement": "Set up a Google Search campaign: define campaign structure, select match types, set bids, and write ad copy \u2014 with Indian market examples.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "78a90bba-4266-4a00-b10d-a385d20ec75a",
+      "lo_id": "LO11.2",
+      "statement": "Conduct keyword research using Google Keyword Planner \u2014 identifying commercial-intent keywords, Hinglish/vernacular terms, and competitor keywords.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "9368ed97-9c2b-4ace-a960-e84073baf53a",
+      "lo_id": "LO11.3",
+      "statement": "Compute Quality Score, Ad Rank, and actual CPC \u2014 explaining how Google's auction determines ad position and cost.",
+      "blooms_level": "apply"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Paid Search (Google Ads), Keyword Research, and Campaign Management"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "765338d5-57ed-45a1-bb54-73112c8d6cc5",
+      "component_type": "Google Ads Campaign Build",
+      "description": "Students build a mock search campaign for 'Online MBA Programme in India' \u2014 keywords, ad groups, ad copy, budget.",
+      "duration_minutes": 20
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "262516e6-2bc4-4744-a3a0-250ce2a60763",
+      "reference_citations": "McDonald, J. (2023). Google Ads (AdWords) Workbook.",
+      "reading_type": "Workbook"
+    }
+  ]
+}

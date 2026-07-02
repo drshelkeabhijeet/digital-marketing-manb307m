@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "b7baf7ab-2a2c-4369-952a-09ee541dd901",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_04",
+  "lecture_title": "Creating an Effective Website for Digital Marketing",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.2"
+  ],
+  "content": "A brand's website is the only digital asset it fully controls. Key principles: 1. MOBILE-FIRST: India has 70%+ mobile traffic. Flipkart's PWA increased conversions by 70%. 2. PAGE SPEED: On Indian 3G/4G connections, 1-second delay = 7% conversion loss. 3. TRUST SIGNALS: SSL, payment partner logos (Razorpay, Paytm), customer photos, 'Made in India' markers. 4. CORE WEB VITALS: LCP <2.5s, FID <100ms, CLS <0.1. 5. MULTILINGUAL: ShareChat and DailyHunt built billion-dollar businesses serving vernacular audiences.",
+  "learning_objectives": [
+    {
+      "lo_uuid": "30343285-a7df-4234-a94e-12f39d1ed27b",
+      "lo_id": "LO4.1",
+      "statement": "Identify essential design elements of a high-converting marketing website: information architecture, mobile-first responsiveness, page speed, CTA placement, and trust signals.",
+      "blooms_level": "understand"
+    },
+    {
+      "lo_uuid": "1d2ed926-bdf0-48c5-a616-0f8c3798ecab",
+      "lo_id": "LO4.2",
+      "statement": "Apply UX/UI principles \u2014 F-pattern/Z-pattern reading, Hick's law on choice reduction, visual hierarchy \u2014 to critique real Indian brand websites.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "929df30b-00cd-4891-a222-744ad33fc242",
+      "lo_id": "LO4.3",
+      "statement": "Evaluate website performance using Core Web Vitals (LCP, FID, CLS) and Google's mobile-first indexing standards for the Indian market where 70%+ traffic is mobile.",
+      "blooms_level": "evaluate"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Creating an Effective Website for Digital Marketing"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "c3ebf06a-3fbf-4797-a4d6-34f8876abc39",
+      "component_type": "Website Audit Lab",
+      "description": "Students audit a live Indian e-commerce website (Lenskart, Sugar Cosmetics) using Google PageSpeed Insights and mobile-responsiveness checklist.",
+      "duration_minutes": 20
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "466e3b8b-c310-4df7-8ba0-d226ba5633a3",
+      "reference_citations": "Krug, S. (2014). Don't Make Me Think, Revisited. New Riders.",
+      "reading_type": "Reference"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "15ed6862-4b93-4127-8bb1-c3599156012f",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_08",
+  "lecture_title": "Social Media Strategy and Creating Engaging Content",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.3"
+  ],
+  "content": "Content strategy framework: Define 3-5 content pillars, plan 2-4 weeks ahead, map to cultural moments (Diwali, Holi, Eid \u2014 engagement peaks). The 70-20-10 rule: 70% established formats, 20% iterations, 10% experimental. PLATFORM-NATIVE CREATION: Reels need hook in 1.5 seconds + trending audio + on-screen captions. LinkedIn carousels: 'X lessons from Y', data-driven insights. Twitter threads: strong opening tweet, 5-10 tweets building argument. YouTube Shorts: quick tips, behind-the-scenes. WHAT GOES VIRAL IN INDIA: Emotional resonance (Surf Excel Ramzan ad), humour + self-awareness (CRED), cultural timing (Fevicol festive ads), local language, nostalgia (Paper Boat).",
+  "learning_objectives": [
+    {
+      "lo_uuid": "0cbb9923-ae1e-44c1-a62c-051a890e7e59",
+      "lo_id": "LO8.1",
+      "statement": "Design a 30-day social media content calendar balancing content pillars (educational, entertaining, promotional, community) across platforms for an Indian brand.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "5e56bb29-a203-4986-bae1-b6b4fbb293f4",
+      "lo_id": "LO8.2",
+      "statement": "Create platform-native content: Instagram Reel, LinkedIn carousel, Twitter thread, YouTube Short \u2014 all for the same campaign.",
+      "blooms_level": "create"
+    },
+    {
+      "lo_uuid": "8bf88a49-788b-4c62-ab40-e3d0e1ca36f4",
+      "lo_id": "LO8.3",
+      "statement": "Analyse why Indian campaigns went viral: Fevicol's 'Todo Nahi Jodo', Surf Excel's 'Daag Acche Hain', CRED ads \u2014 deconstructing cultural resonance and emotional hooks.",
+      "blooms_level": "analyze"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Social Media Strategy and Creating Engaging Content"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "ec005fad-9656-44f9-a15f-981def519e28",
+      "component_type": "Content Calendar Sprint",
+      "description": "Teams draft a one-week content calendar (3 posts per platform, 2 platforms) for a real Indian brand. Pitch to class.",
+      "duration_minutes": 20
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "ed83c5d2-e255-4086-90a4-5b61a2544781",
+      "reference_citations": "McDonald, J. (2023). Social Media Marketing Workbook.",
+      "reading_type": "Workbook"
+    }
+  ]
+}

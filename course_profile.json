@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.3.0",
+  "course_id": "6d3f8a2b-c91e-4e57-a1d2-7f4c8b9e0a3d",
+  "course_code": "MANB307M",
+  "course_title": "Digital Marketing",
+  "credit_distribution": {
+    "lectures_per_week": 2,
+    "tutorials_per_week": 1,
+    "practicals_per_week": 0,
+    "total_credits": 3.0
+  },
+  "academic_calendar": {
+    "semester_weeks": 15,
+    "lecture_duration_minutes": 50,
+    "lab_duration_minutes": 0
+  },
+  "pedagogical_profile": {
+    "frameworks": [
+      "Backward Design",
+      "Constructive Alignment",
+      "Bloom's Revised Taxonomy"
+    ],
+    "accreditation": {
+      "type": "AICTE / NEP 2020",
+      "program_outcomes_mapped": [
+        "PO1 - Domain Knowledge",
+        "PO2 - Problem Analysis",
+        "PO3 - Design/Development of Solutions",
+        "PO4 - Modern Tool Usage",
+        "PO7 - Sustainability Awareness"
+      ],
+      "nep_2020_aligned": true,
+      "aicte_aligned": true
+    }
+  },
+  "course_outcomes": [
+    {
+      "co_uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "co_id": "307M.1",
+      "statement": "Understand digital marketing channels and their strategic role in business.",
+      "blooms_level": "understand",
+      "program_outcomes": ["PO1"]
+    },
+    {
+      "co_uuid": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+      "co_id": "307M.2",
+      "statement": "Apply tools like SEO, SEM, and analytics to drive marketing strategies.",
+      "blooms_level": "apply",
+      "program_outcomes": ["PO2", "PO4"]
+    },
+    {
+      "co_uuid": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+      "co_id": "307M.3",
+      "statement": "Analyze social media engagement and ROI for digital campaigns.",
+      "blooms_level": "analyze",
+      "program_outcomes": ["PO2", "PO3"]
+    },
+    {
+      "co_uuid": "d4e5f6a7-b8c9-0123-defa-234567890123",
+      "co_id": "307M.4",
+      "statement": "Evaluate the impact of emerging technologies like AI in digital marketing.",
+      "blooms_level": "evaluate",
+      "program_outcomes": ["PO3", "PO7"]
+    }
+  ],
+  "syllabus_outline": [
+    {
+      "unit_uuid": "e5f6a7b8-c9d0-1234-efab-345678901234",
+      "unit_number": 1,
+      "title": "Introduction to Digital Marketing",
+      "description": "Foundational concepts: definition, evolution, traditional vs digital marketing, digital marketing channels (Search, Social Media, Email, Content, Affiliate), role in business, strategy development, and key metrics/KPIs.",
+      "hours_allocated": 9,
+      "key_topics": [
+        "Definition and Evolution of Digital Marketing",
+        "Traditional vs. Digital Marketing",
+        "Digital Marketing Channels: Search Engine, Social Media, Email, Content Marketing, Affiliate Marketing",
+        "The Role of Digital Marketing in Business",
+        "Digital Marketing Strategy Development",
+        "Key Digital Marketing Metrics and KPIs"
+      ]
+    },
+    {
+      "unit_uuid": "f6a7b8c9-d0e1-2345-fabc-456789012345",
+      "unit_number": 2,
+      "title": "Website and Content Marketing",
+      "description": "Effective website design for digital marketing, content marketing strategy and types (Blogs, Articles, Videos, Infographics), SEO (On-page, Off-page, Technical), content creation and curation.",
+      "hours_allocated": 9,
+      "key_topics": [
+        "Creating an Effective Website for Digital Marketing",
+        "Content Marketing Strategy and Types: Blogs, Articles, Videos, Infographics",
+        "SEO: On-page, Off-page, and Technical SEO",
+        "Content Creation and Curation"
+      ]
+    },
+    {
+      "unit_uuid": "a7b8c9d0-e1f2-3456-abcd-567890123456",
+      "unit_number": 3,
+      "title": "Social Media Marketing",
+      "description": "Social media platforms (Facebook, Instagram, LinkedIn, Twitter, YouTube, TikTok), social media strategy, engaging content creation, paid advertising (Facebook/Instagram/LinkedIn Ads), influencer marketing, and social media analytics/ROI.",
+      "hours_allocated": 12,
+      "key_topics": [
+        "Introduction to Social Media Platforms",
+        "Social Media Marketing Strategy",
+        "Creating Engaging Social Media Content",
+        "Paid Advertising: Facebook Ads, Instagram Ads, LinkedIn Ads",
+        "Influencer Marketing and Its Role",
+        "Social Media Analytics and Measuring ROI"
+      ]
+    },
+    {
+      "unit_uuid": "b8c9d0e1-f2a3-4567-bcde-678901234567",
+      "unit_number": 4,
+      "title": "Search Engine Marketing (SEM) and Email Marketing",
+      "description": "Paid search advertising with Google Ads, keyword research and campaign management, ad copywriting, optimizing search ads, email marketing campaigns and automation, building email lists, and analyzing email campaign performance.",
+      "hours_allocated": 9,
+      "key_topics": [
+        "Paid Search Advertising (Google Ads)",
+        "Keyword Research and Campaign Management",
+        "Ad Copywriting for Search Ads",
+        "Optimizing Search Engine Ads",
+        "Email Marketing Campaigns and Automation",
+        "Building and Managing Email Lists",
+        "Analysing Email Marketing Campaign Performance"
+      ]
+    },
+    {
+      "unit_uuid": "c9d0e1f2-a3b4-5678-cdef-789012345678",
+      "unit_number": 5,
+      "title": "Analytics, Conversion Optimization, and Digital Marketing Trends",
+      "description": "Google Analytics and web analytics tools, tracking/measuring campaigns, conversion rate optimization (CRO), A/B and multivariate testing, data-driven marketing, and future trends (AI, Machine Learning, Voice Search, Video Marketing).",
+      "hours_allocated": 9,
+      "key_topics": [
+        "Google Analytics and Web Analytics Tools",
+        "Tracking and Measuring Digital Marketing Campaigns",
+        "Conversion Rate Optimization (CRO)",
+        "A/B Testing and Multivariate Testing",
+        "Data-driven Marketing",
+        "Future Trends: AI, ML, Voice Search, Video Marketing"
+      ]
+    }
+  ],
+  "reference_books": [
+    "Chaffey, D. & Ellis-Chadwick, F. — Digital Marketing: Strategy, Implementation, and Practice",
+    "Kotler, P., Kartajaya, H., & Setiawan, I. — Marketing 4.0: Moving from Traditional to Digital",
+    "Deiss, R. & Henneberry, R. — Digital Marketing for Dummies",
+    "Clarke, A. — SEO 2023: Learn Search Engine Optimization with Smart Internet Marketing Strategies",
+    "Enge, E., Spencer, S., & Stricchiola, J. — The Art of SEO",
+    "Barker, M. et al. — Social Media Marketing: A Strategic Approach",
+    "McDonald, J. — Google Ads (AdWords) Workbook",
+    "White, C.S. — Email Marketing Rules",
+    "Hemann, C. & Burbary, K. — Digital Marketing Analytics"
+  ],
+  "indian_context_cases": [
+    "Zomato's multi-channel digital growth strategy (SEO + Social + Content)",
+    "Nykaa's influencer-driven social media marketing dominance",
+    "Licious and Mamaearth: Content-first D2C brand building",
+    "CRED's gamified engagement and referral marketing model",
+    "Flipkart Big Billion Days: Integrated SEM + email + social campaign architecture",
+    "Amul's topical content marketing on social media",
+    "Swiggy Instamart's hyperlocal digital advertising",
+    "Tata Neu's super-app digital ecosystem strategy",
+    "Jio's disruptive digital acquisition funnel",
+    "Zerodha's content and community-led growth without ads"
+  ]
+}

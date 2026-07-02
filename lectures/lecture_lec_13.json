@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "12b38855-6091-4a30-93bd-ed9e88851c5d",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_13",
+  "lecture_title": "Email Marketing Campaigns, Automation, List Building, and Performance Analysis",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.2",
+    "307M.3"
+  ],
+  "content": "Email has the highest ROI (Rs. 3,600 for every Rs. 100 spent). TYPES: Welcome sequence (50-70% open rates), Promotional broadcasts (segmented for Big Billion Days), Abandoned cart (3-email sequence: reminder \u2192 social proof \u2192 urgency, 70%+ abandonment rate in India), Post-purchase (Amazon's cross-sell emails drive 15-20% repeats), Re-engagement, Transactional (80%+ open rates). LIST BUILDING: Lead magnets, progressive profiling, DPDP Act 2023 compliance (explicit consent, easy opt-out). INDIAN BENCHMARKS: Open rate 18-25% (B2C), CTR 2-5%, CTOR 10-20%, Conversion 1-3%, Bounce <2%, Unsubscribe <0.5%, Spam <0.1%. Tools: Zoho Campaigns (Indian, DPDP-compliant), Mailchimp, Klaviyo. Mobile-first design (60%+ opens on mobile).",
+  "learning_objectives": [
+    {
+      "lo_uuid": "27464062-54d7-4444-aa44-f477542feebb",
+      "lo_id": "LO13.1",
+      "statement": "Design email campaigns: welcome sequence, promotional broadcast, abandoned cart recovery, and re-engagement flow \u2014 using Indian e-commerce journey stages.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "667547ff-2d79-4412-b610-15d8ab8130b3",
+      "lo_id": "LO13.2",
+      "statement": "Build and segment email lists using lead magnets, progressive profiling, and behavioural triggers \u2014 compliant with India's DPDP Act 2023 and GDPR.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "7d4ec6da-b02f-4c87-b296-684507095704",
+      "lo_id": "LO13.3",
+      "statement": "Analyse email performance: open rate, CTR, conversion rate, bounce rate, unsubscribe rate, deliverability \u2014 with Indian industry benchmarks.",
+      "blooms_level": "analyze"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Email Marketing Campaigns, Automation, List Building, and Performance Analysis"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "7a2a4419-9357-468e-803b-1d591768ba83",
+      "component_type": "Email Sequence Design",
+      "description": "Draft a 5-email welcome sequence for an Indian online learning platform. Include subject lines, preview text, body outline, CTA.",
+      "duration_minutes": 20
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "24b546a6-a3a8-4784-9915-6a99ac1ac14e",
+      "reference_citations": "White, C.S. (2018). Email Marketing Rules.",
+      "reading_type": "Textbook"
+    }
+  ]
+}
